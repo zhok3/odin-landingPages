@@ -1,3 +1,50 @@
-html {
-    background-color: red;
+* {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style-type: none;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+.container {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  background-color: #1f2937;
+}
+
+.header__top {
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__logo-link {
+  color: #fff;
+  font-weight: 700;
+  font-size: 22px;
+}
+
+.header__nav {
+  display: flex;
+  gap: 20px;
+}
+
+.header__nav-item {
+  color: #e5e7eb;
+  font-size: 18px;
+  font-weight: 300;
 }
